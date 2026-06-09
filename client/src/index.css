@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+@theme{
+  --color-primary:#F84565;
+  --color-primary-dull:#D63854;
+}
+
+
+
+*{
+  font-family: "Outfit", sans-serif;
+}
+
+body{
+  color:white;
+  background-color: #090908;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.no-scrollbar {
+  scrollbar-width:none;
+}
+
+.site-shell {
+  width: min(100%, 86rem);
+  margin-inline: auto;
+  padding-inline: clamp(1.5rem, 3vw, 3rem);
+}
+
+.page-shell {
+  width: min(100%, 86rem);
+  margin-inline: auto;
+  padding-inline: clamp(1.5rem, 3vw, 3rem);
+}
+
+.section-shell {
+  width: min(100%, 78rem);
+  margin-inline: auto;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+ 

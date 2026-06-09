@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "test:website": "node --test tests/live-api.test.mjs tests/frontend-build.test.mjs"
+  },
+  "dependencies": {
+    "ingest": "^1.0.0"
+  }
+}
